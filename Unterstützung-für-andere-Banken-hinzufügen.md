@@ -10,3 +10,6 @@ Ein Stadtpunkt ist, falls vorhanden, die APP der jeweiligen Bank. Hierzu belausc
 ## HTML-Parsen
 Für das Parsen von HTML Seiten steht [http://htmlunit.sourceforge.net/](HTMLUnit) plattformübergreifend zur Verfügung.
 
+# Entwicklungsumgebung
+Für die Einrichtung von Eclipse für Hibiscus/Jameica  gibt es auf der [https://www.willuhn.de/wiki/doku.php?id=develop:eclipse](Projektwebseite) eine gute Anleitung.
+Anschließend muss man die Sourcen von Depotviewer analog hinzufügen.
